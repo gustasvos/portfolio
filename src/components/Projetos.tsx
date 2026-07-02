@@ -53,13 +53,29 @@ const projetos: Projeto[] = [
     {
         titulo: "Visualização de Dados do ComexStat",
         descricao:
-            "Site com visualização dos dados do comércio exterior dos municípios paulistas. Apresenta dados tratados e filtrados em gráficos para facilitar a análise por período.",
+            `
+            Site com visualização dos dados do comércio exterior dos municípios paulistas. Apresenta dados tratados e filtrados em gráficos para facilitar a análise por período.
+            Realizado para um cliente, que tinha como principal desejo ter acesso fácil a base de dados filtrada e que pudesse gerar novos gráficos.
+
+            O projeto foi desenvolvido em equipe com a metodologia Scrum, portanto foram executados os principais artefatos ao longo de 3 sprints:
+            Backlog de Produto, Sprint Planning, Backlog da Sprint, Daily Meetings e Sprint Review. 
+
+            Focamos a primeira entrega em criar um ambiente no Google Colab com os dados solicitados já filtrados para o estado de SP no período de 2019-2025
+            (início da pandemia - mês atual), porém com possibilidade de expandir a busca para outros estados e anos anteriores até 1997 (inicío da base de dados ComexStat). 
+            Já na segunda entrega foram realizados os gráficos com as buscas solicitadas, como busca por Valor Agregado, cálculo de Valor FOB e kg Líquido, além dos filtros por regiões do estado. 
+            Finalmente na última entrega o site foi refinado para sustentar multiplas sessões simultaneamente, ter melhor performance e ter design responsivo para mobile.
+
+            Como desenvolvedor inicialmente desenvolvi os primeiros gráficos que contribuiram para o design final, e também colaborei com a equipe no aprendizado da biblioteca Pandas, visto que já havia utilizado anteriormente.
+            Posteriormente desenvolvi com HTML e CSS a tela que mostra os gráficos e os campos para selecionar as opções de busca e filtros. No final desenvolvi com Flask (Python) a lógica de sessões
+            e armazenamento temporário local dos gráficos gerados para que o site aceitasse ações de vários usuários ao mesmo tempo.
+            
+            `,
         desafio:
             "Tratamento e processamento de grandes volumes de dados sem comprometer a performance do site.",
         hardSkills: ["Python", "Pandas", "Scrum", "Flask", "HTML5", "CSS3"],
         softSkills: ["Metodologia Agíl", "Gestão de projeto em equipe", "Gestão de tempo"],
         repo: "https://github.com/gustasvos/API-Crows",
-        media: "/api-comex.gif"
+        media: "/api-comex-1.5.mp4"
     },
 ]
 
@@ -88,11 +104,10 @@ function MediaPlaceholder({ src, titulo }: { src?: string; titulo: string }) {
         return (
             <video
                 src={src}
-                autoPlay
-                loop
+                controls
                 muted
                 playsInline
-                className="w-full h-full object-cover rounded-xl"
+                className="w-full h-full object-contain rounded-xl"
                 title={titulo}
             />
         )
