@@ -30,9 +30,7 @@ export default function Intro() {
                     {/* Bio */}
                     <p className="text-base-content/80 leading-relaxed max-w-xl">
                         Estudante de Desenvolvimento de Software Multiplataforma na Fatec SJC,
-                        atualmente focado em tecnologias Backend e Banco de Dados.<br /><br/>
-                        <strong className="text-base-content">Objetivo Profissional:</strong> Desenvolvedor Backend com interesse em desenvolvimento de
-                        APIs REST e gerenciamento de banco de dados SQL e NoSQL
+                        atualmente focado no desenvolvimento de softwares web para resolução de problemas reais.<br /><br/>
                     </p>
 
                     {/* Contatos */}
