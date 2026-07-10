@@ -3,7 +3,6 @@ import Header from "./components/Header"
 import Curriculo from "./components/Curriculo"
 import Projetos from "./components/Projetos"
 import Eventos from "./components/Eventos"
-import Pilares from "./components/Pilares"
 
 export default function App() {
     return (
@@ -35,7 +34,6 @@ export default function App() {
                     <div className="border-t border-base-300" />
                 </div>
 
-                <Pilares />
             </main>
 
             <footer className="border-t border-base-300 py-10 px-6">

@@ -5,13 +5,6 @@ const navLinks = [
     { label: "Currículo e Habilidades", href: "#curriculo" },
     { label: "Projetos", href: "#projetos" },
     { label: "Eventos", href: "#eventos" },
-    { label: "Cultura", href: "#pilares" },
-]
-
-const themes = [
-    { label: "Padrão", value: "halloween" },
-    { label: "Light", value: "light" },
-    { label: "Dark", value: "dark" },
 ]
 
 export default function Header() {
