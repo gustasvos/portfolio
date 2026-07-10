@@ -13,6 +13,33 @@ interface Projeto {
 
 const projetos: Projeto[] = [
     {
+        titulo: "Visualização de Dados do ComexStat",
+        descricao:
+            `
+            Site com visualização dos dados do comércio exterior dos municípios paulistas. Apresenta dados tratados e filtrados em gráficos para facilitar a análise por período.
+            Realizado para um cliente, que tinha como principal desejo ter acesso fácil a base de dados filtrada e que pudesse gerar novos gráficos.
+
+            O projeto foi desenvolvido em equipe com a metodologia Scrum, portanto foram executados os principais artefatos ao longo de 3 sprints:
+            Backlog de Produto, Sprint Planning, Backlog da Sprint, Daily Meetings e Sprint Review. 
+
+            Focamos a primeira entrega em criar um ambiente no Google Colab com os dados solicitados já filtrados para o estado de SP no período de 2019-2025
+            (início da pandemia - mês atual), com possibilidade de expandir a busca para outros estados e anos anteriores até 1997. 
+            Na segunda entrega foram realizados os gráficos de importações e exportações por Valor Agregado,Valor FOB e kg Líquido, além dos filtros por regiões do estado. 
+            Finalmente na última entrega o site foi refinado para sustentar multiplas sessões simultaneamente, ter melhor performance e design responsivo para mobile.
+
+            Como desenvolvedor inicialmente desenvolvi os gráficos que contribuiram para o design final, e também colaborei com a equipe no aprendizado da biblioteca Pandas, pois já havia utilizado anteriormente.
+            Posteriormente desenvolvi com HTML e CSS a tela que visualiza os gráficos e os campos para selecionar as opções de busca e filtros. No final desenvolvi com Flask (Python) a lógica de sessões
+            e armazenamento temporário local dos gráficos gerados para que o site aceitasse ações de vários usuários ao mesmo tempo.
+            
+            `,
+        desafio:
+            "Tratamento e processamento de grandes volumes de dados sem comprometer a performance do site.",
+        hardSkills: ["Python", "Pandas", "Scrum", "Flask", "HTML5", "CSS3"],
+        softSkills: ["Metodologia Agíl", "Gestão de projeto em equipe", "Gestão de tempo"],
+        repo: "https://github.com/gustasvos/API-Crows",
+        media: "/api-comex-1.5.mp4"
+    },
+    {
         titulo: "Controle de Projetos e Apontamentos de Horas - GSW",
         descricao:
             `Plataforma para gerenciamento de equipes de desenvolvimento, inspirada no PSOffice e Jira. 
@@ -37,7 +64,7 @@ const projetos: Projeto[] = [
         hardSkills: ["Java", "Spring Boot", "RabbitMQ", "MySQL", "MongoDB", "Docker", "Scrum", "React", "TailwindCSS", "DaisyUI"],
         softSkills: ["Comunicação", "Input/Feedback", "Análise", "Gestão de Tempo"],
         repo: "https://github.com/fatec-api/java-the-hutt",
-        media: "/api-gsw.gif"
+        media: "/gsw-apontamentos.mp4"
     },
     {
         titulo: "Plataforma de Gestão Integrada — CRM Newe Logística",
@@ -50,17 +77,7 @@ const projetos: Projeto[] = [
         repo: "https://github.com/gustasvos/kingfisher-fatec-api",
         media: "/api-newe.png"
     },
-    {
-        titulo: "Visualização de Dados do ComexStat",
-        descricao:
-            "Site com visualização dos dados do comércio exterior dos municípios paulistas. Apresenta dados tratados e filtrados em gráficos para facilitar a análise por período.",
-        desafio:
-            "Tratamento e processamento de grandes volumes de dados sem comprometer a performance do site.",
-        hardSkills: ["Python", "Pandas", "Scrum", "Flask", "HTML5", "CSS3"],
-        softSkills: ["Metodologia Agíl", "Gestão de projeto em equipe", "Gestão de tempo"],
-        repo: "https://github.com/gustasvos/API-Crows",
-        media: "/api-comex.gif"
-    },
+    
 ]
 
 function GitHubIcon() {
@@ -88,11 +105,10 @@ function MediaPlaceholder({ src, titulo }: { src?: string; titulo: string }) {
         return (
             <video
                 src={src}
-                autoPlay
-                loop
+                controls
                 muted
                 playsInline
-                className="w-full h-full object-cover rounded-xl"
+                className="w-full h-full object-contain rounded-xl"
                 title={titulo}
             />
         )

@@ -29,6 +29,11 @@ export default function App() {
                 </div>
 
                 <Eventos />
+                
+                <div className="max-w-5xl mx-auto px-6">
+                    <div className="border-t border-base-300" />
+                </div>
+
             </main>
 
             <footer className="border-t border-base-300 py-10 px-6">

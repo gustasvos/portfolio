@@ -53,6 +53,7 @@ export default function Curriculo() {
                     {/* Formação */}
                     <div>
                         <h2 className="text-xl font-bold mb-6">Formação Acadêmica</h2>
+
                         <TimelineItem
                             title="Desenvolvimento de Software Multiplataforma"
                             subtitle="Fatec São José dos Campos"
