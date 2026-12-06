@@ -13,6 +13,32 @@ interface Projeto {
 
 const projetos: Projeto[] = [
     {
+        titulo: "Pulso Urbano - Estações Meteorológicas de Baixo Custo",
+        descricao: 
+            `
+            Plataforma capaz de capturar continuamente dados de estações meteorológicas de baixo custo, processá-los e disponibilizá-los 
+            como série histórica estruturada, com isolamento de dados por município, controle de acesso por perfil,
+            soberania e resiliência na ingestão de dados, de modo que nenhuma leitura de campo seja perdida.
+
+            O projeto foi desenvolvido em equipe com a metodologia Scrum, portanto foram executados os principais artefatos ao longo de 3 sprints:
+            Backlog de Produto, Sprint Planning, Backlog da Sprint, Daily Meetings e Sprint Review. Também foram aplicadas práticas de DevOps, em que eu
+            fui responsável pela aplicação do processo de deploy automático (Continuous Development).
+
+            Desenvolvemos uma arquitetura em serviços isolados e planejada para ser aplicada em servidores em uma infraestrutura física, que também foi
+            pensada pela equipe, com a governança do produto, custos de equipamentos para a licitação do sistema. Também foram entregues manuais de instalação,
+            o código para uma estação ESP32 de leitura de partículas de ar PM2.5 e PM10.
+
+            Na equipe fui responsável pelo código C++ da estação ESP32 com sensor de leitura de qualidade do ar, colaborei com o desenvolvimento do serviço
+            de gestão de usuários principalmente na autenticação dos 3 perfis, e no planejamento da infraestrutura física com 4 servidores, com um manual de instalação
+            para cada servidor com Ubuntu Server.
+            `,
+        desafio: "Criação e aplicação do processo de DevOps na equipe",
+        hardSkills: ["Typescript", "Nodejs", "React", "C++", "DevOps"],
+        softSkills: ["Metodologia Agíl", "Gestão de projeto em equipe", "Análise"],
+        repo: "https://github.com/ELEMENTARES-DSM/API-4SEMESTRE",
+        media: "./api-pulso.gif",
+    },
+    {
         titulo: "Visualização de Dados do ComexStat",
         descricao:
             `
